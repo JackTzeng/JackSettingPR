@@ -2,20 +2,23 @@
 
 本 Repository **僅用於公開發布 JackSetting Android 正式 APK**。它不存放原始碼、簽章金鑰、私有 CI 設定或 QA 測試包。開發用 Repository `JackTzeng/JackSetting` 持續保持 **Private**。
 
-> **最新正式版：v0.9.30（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.30)。
+> **最新正式版：v0.9.64（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.64)。
 
 ## 直接下載
 
-- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.30/JackSetting-v0.9.30-release.apk)** — 全部五個漫畫來源
-- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.30/JackSetting-v0.9.30-clean-release.apk)** — 漫畫集、CopyManga
+- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.64/JackSetting-v0.9.64-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
+- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.64/JackSetting-v0.9.64-clean-release.apk)** — 漫畫集、CopyManga
 
-### 漫畫章節操作修正（v0.9.30）
+### 漫畫集重複漫畫卡（v0.9.64）
 
-在 **v0.9.29** 或 **v0.9.28** 上點「章節」仍跳出中間選單的使用者，請在 JackSetting **設定 → 應用程式更新 → 檢查更新**，升級至 v0.9.30。
+部分作品在漫畫集來源本身就有兩筆不同的資料，所以搜尋或分類會出現兩張看起來一樣的卡。v0.9.64 起：
 
-v0.9.30 的「章節」直接進入章節清單；漫畫集、WNACG 的離線保存改由同一列的「⋮」操作存取。請確認收藏、閱讀紀錄及離線內容保留，**更新時不要解除安裝原本的正式 App**。
+- 已確認是同一本的作品只顯示一張卡，收藏與閱讀紀錄不變。
+- 尚未確認的同名作品保留兩張卡，卡片第二行標示「同名×2」，表示來源有兩筆，不是 App 錯誤。
 
-歷史版本：[v0.9.29](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.29) · [v0.9.28](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.28)。
+已安裝正式版的使用者請在 JackSetting **設定 → 應用程式更新** 更新，**更新時不要解除安裝原本的正式 App**。
+
+歷史版本：[全部 Releases](https://github.com/JackTzeng/JackSettingPR/releases) · [v0.9.63](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.63) · [v0.9.62](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.62)。
 
 上述檔案均已通過固定正式簽章及 SHA-256 檢查。請使用 Android 正常安裝流程，不要解除安裝已有正式版以免刪除收藏、紀錄和離線資料。
 
