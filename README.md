@@ -2,23 +2,27 @@
 
 本 Repository **僅用於公開發布 JackSetting Android 正式 APK**。它不存放原始碼、簽章金鑰、私有 CI 設定或 QA 測試包。開發用 Repository `JackTzeng/JackSetting` 持續保持 **Private**。
 
-> **最新正式版：v0.9.65（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.65)。
+> **最新正式版：v0.9.66（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.66)。
 
 ## 直接下載
 
-- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.65/JackSetting-v0.9.65-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
-- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.65/JackSetting-v0.9.65-clean-release.apk)** — 漫畫集、CopyManga
+- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.66/JackSetting-v0.9.66-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
+- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.66/JackSetting-v0.9.66-clean-release.apk)** — 漫畫集、CopyManga
+
+### 閃退紀錄（v0.9.66）
+
+App 閃退時會在本機保存最後一次的錯誤紀錄（不會上傳）。下次開啟 App 會提示一次，可直接「複製錯誤紀錄」；之後也能在 **設定 → 閃退紀錄** 查看、複製或清除。
 
 ### 漫畫集重複漫畫卡（v0.9.64–v0.9.65）
 
 部分作品在漫畫集來源本身就有兩筆不同的資料，所以搜尋或分類會出現兩張看起來一樣的卡。
 
-- 已確認是同一本的作品只顯示一張卡，收藏與閱讀紀錄不變。v0.9.65 新增《治癒我的邪神》：只顯示持續更新的 83 話版本，舊的 6 話版本不再另外出現。
+- 已確認是同一本的作品只顯示一張卡，收藏與閱讀紀錄不變。v0.9.66 新增《治癒我的邪神》：只顯示持續更新的 83 話版本，舊的 6 話版本不再另外出現。
 - 尚未確認的同名作品保留兩張卡，卡片第二行標示「同名×2」，表示來源有兩筆，不是 App 錯誤。
 
 已安裝正式版的使用者請在 JackSetting **設定 → 應用程式更新** 更新，**更新時不要解除安裝原本的正式 App**。
 
-歷史版本：[全部 Releases](https://github.com/JackTzeng/JackSettingPR/releases) · [v0.9.64](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.64) · [v0.9.63](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.63)。
+歷史版本：[全部 Releases](https://github.com/JackTzeng/JackSettingPR/releases) · [v0.9.65](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.65) · [v0.9.64](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.64)。
 
 上述檔案均已通過固定正式簽章及 SHA-256 檢查。請使用 Android 正常安裝流程，不要解除安裝已有正式版以免刪除收藏、紀錄和離線資料。
 
