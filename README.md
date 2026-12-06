@@ -2,12 +2,16 @@
 
 本 Repository **僅用於公開發布 JackSetting Android 正式 APK**。它不存放原始碼、簽章金鑰、私有 CI 設定或 QA 測試包。開發用 Repository `JackTzeng/JackSetting` 持續保持 **Private**。
 
-> **最新正式版：v0.9.69（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.69)。
+> **最新正式版：v0.9.70（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.70)。
 
 ## 直接下載
 
-- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.69/JackSetting-v0.9.69-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
-- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.69/JackSetting-v0.9.69-clean-release.apk)** — 漫畫集、CopyManga
+- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.70/JackSetting-v0.9.70-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
+- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.70/JackSetting-v0.9.70-clean-release.apk)** — 漫畫集、CopyManga
+
+### 閱讀畫面跳回修正（v0.9.70）
+
+修正 v0.9.69 起，閱讀時停下約半秒後畫面自動跳回該頁開頭的問題（凹凸漫、本機漫畫）。現在只在打開章節時回到上次閱讀的位置一次。
 
 ### 凹凸漫閱讀滑動更順（v0.9.69）
 
@@ -32,7 +36,7 @@ App 閃退時會在本機保存最後一次的錯誤紀錄（不會上傳）。�
 
 已安裝正式版的使用者請在 JackSetting **設定 → 應用程式更新** 更新，**更新時不要解除安裝原本的正式 App**。
 
-歷史版本：[全部 Releases](https://github.com/JackTzeng/JackSettingPR/releases) · [v0.9.68](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.68) · [v0.9.67](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.67)。
+歷史版本：[全部 Releases](https://github.com/JackTzeng/JackSettingPR/releases) · [v0.9.69](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.69) · [v0.9.68](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.68)。
 
 上述檔案均已通過固定正式簽章及 SHA-256 檢查。請使用 Android 正常安裝流程，不要解除安裝已有正式版以免刪除收藏、紀錄和離線資料。
 
