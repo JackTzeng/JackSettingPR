@@ -2,12 +2,16 @@
 
 本 Repository **僅用於公開發布 JackSetting Android 正式 APK**。它不存放原始碼、簽章金鑰、私有 CI 設定或 QA 測試包。開發用 Repository `JackTzeng/JackSetting` 持續保持 **Private**。
 
-> **最新正式版：v0.9.66（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.66)。
+> **最新正式版：v0.9.68（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.68)。
 
 ## 直接下載
 
-- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.66/JackSetting-v0.9.66-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
-- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.66/JackSetting-v0.9.66-clean-release.apk)** — 漫畫集、CopyManga
+- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.68/JackSetting-v0.9.68-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
+- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.68/JackSetting-v0.9.68-clean-release.apk)** — 漫畫集、CopyManga
+
+### 凹凸漫閱讀閃退修正（v0.9.68）
+
+修正凹凸漫閱讀時切換章節或返回章節清單偶爾閃退的問題（例如《這一世我要開後宮》這類單章圖片上百張的作品）。原因是透過 v0.9.66 的閃退紀錄找到的。
 
 ### 閃退紀錄（v0.9.66）
 
@@ -22,7 +26,7 @@ App 閃退時會在本機保存最後一次的錯誤紀錄（不會上傳）。�
 
 已安裝正式版的使用者請在 JackSetting **設定 → 應用程式更新** 更新，**更新時不要解除安裝原本的正式 App**。
 
-歷史版本：[全部 Releases](https://github.com/JackTzeng/JackSettingPR/releases) · [v0.9.65](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.65) · [v0.9.64](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.64)。
+歷史版本：[全部 Releases](https://github.com/JackTzeng/JackSettingPR/releases) · [v0.9.67](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.67) · [v0.9.66](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.66)。
 
 上述檔案均已通過固定正式簽章及 SHA-256 檢查。請使用 Android 正常安裝流程，不要解除安裝已有正式版以免刪除收藏、紀錄和離線資料。
 
