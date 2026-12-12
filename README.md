@@ -2,12 +2,16 @@
 
 本 Repository **僅用於公開發布 JackSetting Android 正式 APK**。它不存放原始碼、簽章金鑰、私有 CI 設定或 QA 測試包。開發用 Repository `JackTzeng/JackSetting` 持續保持 **Private**。
 
-> **最新正式版：v0.9.75（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.75)。
+> **最新正式版：v0.9.76（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.76)。
 
 ## 直接下載
 
-- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.75/JackSetting-v0.9.75-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
-- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.75/JackSetting-v0.9.75-clean-release.apk)** — 漫畫集、CopyManga
+- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.76/JackSetting-v0.9.76-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
+- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.76/JackSetting-v0.9.76-clean-release.apk)** — 漫畫集、CopyManga
+
+### 紙質風格新聞閃退修正（v0.9.76）
+
+修正紙質風格進入新聞頁時，搜尋框標籤縮放導致的閃退。可直接從原版 App 檢查更新，無須清除資料或重設風格。
 
 ### 收藏、章節更新與搜尋（v0.9.71–v0.9.75）
 
