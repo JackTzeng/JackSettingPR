@@ -2,12 +2,18 @@
 
 本 Repository **僅用於公開發布 JackSetting Android 正式 APK**。它不存放原始碼、簽章金鑰、私有 CI 設定或 QA 測試包。開發用 Repository `JackTzeng/JackSetting` 持續保持 **Private**。
 
-> **最新正式版：v0.9.70（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.70)。
+> **最新正式版：v0.9.75（已公開發布）** — [查看 Release](https://github.com/JackTzeng/JackSettingPR/releases/tag/v0.9.75)。
 
 ## 直接下載
 
-- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.70/JackSetting-v0.9.70-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
-- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.70/JackSetting-v0.9.70-clean-release.apk)** — 漫畫集、CopyManga
+- **[Full 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.75/JackSetting-v0.9.75-release.apk)** — 全部六個漫畫來源（WNACG、漫畫集、Free X Comics、naver韓漫、CopyManga、凹凸漫）
+- **[Clean 正式 APK](https://github.com/JackTzeng/JackSettingPR/releases/download/v0.9.75/JackSetting-v0.9.75-clean-release.apk)** — 漫畫集、CopyManga
+
+### 收藏、章節更新與搜尋（v0.9.71–v0.9.75）
+
+- 凹凸漫合併舊網址造成的重複收藏，保留置頂、最近進度與待看話數。開啟收藏頁的「檢查章節更新」，可補回作品頁提供的封面、標籤和可辨識的章名。
+- 更新檢查會列出建立基準、新增章節、沒有新增及失敗的作品數。首次建立基準時不會把舊章節全部列為新話。
+- 漫畫搜尋框固定顯示。凹凸漫與 Free X Comics 僅篩選已載入的作品。設定中可選擇原始、紙質或週刊風格。
 
 ### 閱讀畫面跳回修正（v0.9.70）
 
